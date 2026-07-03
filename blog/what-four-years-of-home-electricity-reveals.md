@@ -98,7 +98,7 @@ The hour-by-month heatmap is my favourite view of the whole dataset. Each column
 
 ![Average sub-metered energy by hour of day](../images/submetering_by_hour.png)
 
-Stacking the three sub-meters by hour shows which circuits drive the day. The climate circuit (water heater and AC) dominates, with a big morning surge as the tank reheats after overnight use. The kitchen spikes at the obvious moments, a small bump at lunch and a larger one at dinner. Laundry rides mostly in the evening.
+Stacking the three sub-meters by hour shows which circuits drive the day. The climate circuit (water heater and AC) dominates, with a big morning surge as the tank reheats after overnight use. The kitchen spikes at the obvious moments, a small bump at lunch and a larger one at dinner. Laundry stays spread across the day and peaks in the early afternoon, since the always-on fridge sits on that circuit too.
 
 The most revealing figure, though, is the one that is not on any chart. Add up all three sub-meters across four years and they account for only **48.8% of the home's total energy**. The other **51.2%**, which is lighting, wall sockets, electronics, and everything not on a named circuit, is simply invisible to the sub-meters. If you are building anything that reasons about home energy, that number is worth remembering: the circuits you can see may be the minority of what you are trying to explain. Of the metered half, the climate circuit alone is roughly **13,200 kWh**, against about 2,700 for laundry and 2,300 for the kitchen.
 
